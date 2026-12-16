@@ -580,7 +580,7 @@ class PulseService : Service(), SensorEventListener {
     }
 }
 
-private data class AnalysisResult(val beats: List<BeatPoint>, val durationMs: Long)
+data class AnalysisResult(val beats: List<BeatPoint>, val durationMs: Long)
 
 object BeatAnalyzer {
     fun buildWaveformPreview(context: Context, uri: Uri, sensitivity: Float, bassOnly: Boolean): TrackWaveformData {
